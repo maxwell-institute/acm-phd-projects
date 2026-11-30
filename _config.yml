@@ -1,3 +1,3 @@
-theme: jekyll-theme-minimal
 title: ACM PhD Projects
-description: The website for the Maxwell Institute ACM PhD projects from Heriot-Watt University and the University of Edinburgh.
+description: A website for the ACM PhD Projects
+theme: jekyll-theme-cayman
